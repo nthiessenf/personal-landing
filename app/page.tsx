@@ -82,9 +82,9 @@ export default function Home() {
               images={[
                 {
                   src: "/images/great-ascent-cover.jpg",
-                  alt: "The Great Ascent — a candle flame breaking into dawn light",
-                  width: 1200,
-                  height: 630,
+                  alt: "The Great Ascent website hero, with the title visible",
+                  width: 1695,
+                  height: 1130,
                 },
               ]}
               links={[
