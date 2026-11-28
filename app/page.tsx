@@ -76,6 +76,21 @@ export default function Home() {
               ]}
             />
             <Newsletter />
+            <Project
+              title="The Great Ascent"
+              description="An interactive visual documentary exploring how technological breakthroughs and free markets created modern abundance."
+              images={[
+                {
+                  src: "/images/great-ascent-cover.jpg",
+                  alt: "The Great Ascent — a candle flame breaking into dawn light",
+                  width: 1200,
+                  height: 630,
+                },
+              ]}
+              links={[
+                { label: "Visit the site", url: "https://thegreatascent.org" },
+              ]}
+            />
           </div>
         </Section>
 
