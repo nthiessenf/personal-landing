@@ -58,6 +58,21 @@ export default function Home() {
         <Section label="Projects" id="projects">
           <div className="grid gap-12">
             <Project
+              title="The Great Ascent"
+              description="An interactive visual documentary exploring how technological breakthroughs and free markets created modern abundance."
+              images={[
+                {
+                  src: "/images/great-ascent-cover.jpg",
+                  alt: "The Great Ascent website hero, with the title visible",
+                  width: 1695,
+                  height: 1130,
+                },
+              ]}
+              links={[
+                { label: "Visit the site", url: "https://thegreatascent.org" },
+              ]}
+            />
+            <Project
               title="FrugalScan"
               description="AI-powered spending insights from your bank statements. Upload a PDF, get personalized analysis in 60 seconds — no account linking."
               videoUrl="/videos/frugalscan-demo.mp4"
